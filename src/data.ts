@@ -2,7 +2,7 @@ import type { Post } from './types'
 
 // Edit this array to add or change the posts shown on your blog.
 // Separate paragraphs in `content` with a blank line.
-export const initialPosts: Post[] = [
+export const postList: Post[] = [
   {
     id: 'picture-perfect',
     title: 'Picture (Im)perfect',

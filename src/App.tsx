@@ -1,18 +1,13 @@
 import { useMemo, useState } from 'react'
 import { ArrowLeft, ArrowUpRight, Search, VenetianMask, X } from 'lucide-react'
-import { initialPosts } from './data'
+import { postList } from './data'
 import type { Post } from './types'
-
-const formatDate = (date: string) =>
-  new Date(`${date}T12:00:00`).toLocaleDateString('en-US', {
-    month: 'long', day: 'numeric', year: 'numeric',
-  })
 
 function App() {
   const [activePost, setActivePost] = useState<Post | null>(null)
   const [query, setQuery] = useState('')
 
-  const filteredPosts = useMemo(() => initialPosts
+  const filteredPosts = useMemo(() => postList
     .filter((post) => [post.title, post.excerpt, post.content]
       .join(' ').toLowerCase().includes(query.toLowerCase()))
     .sort((a, b) => b.date.localeCompare(a.date)), [query])
