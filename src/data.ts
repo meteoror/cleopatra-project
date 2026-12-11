@@ -4,18 +4,24 @@ import type { Post } from './types'
 // Separate paragraphs in `content` with a blank line.
 export const initialPosts: Post[] = [
   {
-    id: 'small-observations',
-    title: 'The value of small observations',
-    date: '2026-12-08',
-    excerpt: 'A collection of little details can become a way of paying attention.',
-    content: `I have been trying to notice things without immediately turning them into something useful. The particular shade of afternoon light on a wall, a sentence overheard in passing, the sound of a room before anyone speaks.\n\nNone of these observations are especially important on their own. Together, though, they begin to form a record of being somewhere, at a particular time, with a particular point of view.\n\nMaybe that is enough of a reason to write them down.`,
+    id: 'pretty-politics',
+    title: 'Pretty Politics',
+    date: '500 AD',
+    excerpt: 'Cleopatra’s Beauty as a Political Tool',
+    content: 
+    `Cleopatra has been said to use her appearance to enchant potential political allies — she had “the power to subjugate every one, even a love-sated man already past his prime” (yikes!) according to Dio Cassus in Roman History — but was this really true? 
+    Accounts are hasty to paint her in a negative light, believing her previous success with Roman leaders would help her win men’s favor. "... judging by the proofs which she had had before this of the effect of her beauty upon Caius Caesar and Gnaeus the son of Pompey, she had hopes that she would more easily bring Antony to her feet," speaks Plutarch in Life on Antony. Couldn’t it be said, however, that she was simply confident in herself? In the same source, Plutarch states that (according to him) “she went putting her greatest confidence in herself, and in the charms and sorceries of her own person". 
+    Is it so bad for a woman simply to take pride in her appearance, and, in such a heavily misogynistic society (as all olden societies are, most likely). to play into it; even if, and, maybe, ESPECIALLY if it ends up being used to her advantage? Perhaps that’s ONE question Plutarch couldn’t answer!`,
   },
   {
-    id: 'making-things',
-    title: 'On making things slowly',
-    date: '2026-11-21',
-    excerpt: 'Some projects need room to become what they are, rather than a deadline to become finished.',
-    content: `It is tempting to measure a project by how quickly it becomes presentable. But the most interesting parts often happen before that: the false starts, the experiments, the decisions that only make sense after trying the opposite.\n\nI want to leave a little more space for that part of the process. To make something, step away, and return with better questions.`,
+    id: 'good-looking-good-spoken',
+    title: 'Good-Looking, or Good-Spoken?',
+    date: '499 AD',
+    excerpt: 'The Truth Behind Cleopatra’s Looks (Or Lack Thereof)',
+    content: 
+    `Was Cleopatra actually beautiful, or was she simply a really good conversationalist? Plutarch seems to have some doubts about her physical appearance, stating in Life of Antony that “her beauty, as we are told, was in itself not altogether incomparable, nor such as to strike those who saw her.” — basically, that she wasn’t anything special. Not exactly the type of writing one might expect of history's hottest Egyptian queen!
+    However, Plutarch doesn't stop there. He goes on to explain that “converse with her had an irresistible charm,” and that her presence, combined with “the persuasiveness of her discourse,” made her particularly fun to talk to. He even praises her voice, describing how “her tongue, like an instrument of many strings, she could readily turn to whatever language she pleased.” So, perhaps Cleopatra wasn't winning people over with her looks alone. Being multilingual, intelligent, and an excellent conversationalist did most of the “talking”!!
+    Perhaps the real question isn't whether Cleopatra was conventionally beautiful, but whether conventional beauty was ever necessary to her appeal. If her personality could captivate even the most powerful men in Rome, maybe she COULD get away with being a bit “unsightly”!`,
   },
   {
     id: 'a-place-to-keep-things',

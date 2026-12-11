@@ -33,7 +33,7 @@ function App() {
               <ArrowLeft size={15} /> Main page
             </button>
             <div className="article-heading">
-              <span className="eyebrow">{formatDate(activePost.date)}</span>
+              <span className="eyebrow">{activePost.date}</span>
               <h1>{activePost.title}</h1>
               <p className="article-excerpt">{activePost.excerpt}</p>
             </div>
@@ -77,7 +77,7 @@ function App() {
                       <span className="post-title">{post.title}</span>
                       <span className="post-excerpt">{post.excerpt}</span>
                     </span>
-                    <span className="post-date">{formatDate(post.date)}</span>
+                    <span className="post-date">{post.date}</span>
                     <span className="post-arrow"><ArrowUpRight size={17} /></span>
                   </button>
                 ))}
